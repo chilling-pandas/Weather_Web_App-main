@@ -29,8 +29,8 @@ A playful and animated weather application built with **React** and the **OpenWe
 
 1. **Clone the repo:**
 
-```bash
-git clone https://github.com/Debarghya-Das/Weather_Web_App.git
+
+git clone
 cd react-weather-app
 
 🌐 API Used

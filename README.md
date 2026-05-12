@@ -48,6 +48,5 @@ src/
 .env
 
 👨‍💻 Author
-Debarghya Das
-https://github.com/Debarghya-Das
+Sourav Manna
 "# Weather_Web_App-main" 
